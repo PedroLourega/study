@@ -1,0 +1,10 @@
+[api]
+base_url = 'https://pokeapi.co/api/v2/'
+page_limit = 100
+max_offset = 1000
+
+[pipeline]
+name = 'pokeapi_pipeline'
+destination = 'duckdb'
+dataset_name = 'pokeapi_raw'
+dev_page_limit = 2
